@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023", "DOM"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": ["node", "bun"],
+    "paths": {
+      "@sama/shared": ["./../sama-packages/shared/src/index.ts"],
+      "@sama/idl": ["../sama-packages/idl/src/index.ts"],
+      "@sama/api-types": ["../sama-packages/api-types/src/index.ts"],
+      "@sama/config": ["../sama-packages/config/src/index.ts"],
+      "@sama/testkit": ["../sama-packages/testkit/src/index.ts"]
+    }
+  },
+  "include": ["src", "test", "scripts"],
+  "exclude": ["node_modules"]
+}
